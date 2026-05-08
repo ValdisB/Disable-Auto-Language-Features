@@ -43,3 +43,7 @@ It also helps keep Windows clean and predictable after major Windows Updates, wh
 ## Changelog
 ### 1.0.0
 - Initial release
+
+## Support
+If you find this project useful, support it here:
+https://paypal.me/ValdisBerzinsh
